@@ -1,0 +1,9 @@
+Flask>=2.0
+earthengine-api
+requests
+pandas
+numpy
+tensorflow
+opencv-python
+python-dotenv
+scikit-learn
